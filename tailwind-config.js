@@ -1,0 +1,42 @@
+window.tailwind = window.tailwind || {};
+window.tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "on-secondary-fixed-variant": "#1f4f3c",
+        "on-secondary-container": "#8ec0a7",
+        "tertiary": "#e6c185",
+        "outline-variant": "#55423e",
+        "secondary-container": "#1f4f3c",
+        "surface-container-lowest": "#0e0e0e",
+        "secondary": "#9fd1b8",
+        "surface-container-low": "#1b1b1c",
+        "outline": "#a38b86",
+        "background": "#131313",
+        "on-secondary": "#023826",
+        "primary-container": "#e07a5f",
+        "on-background": "#e5e2e1",
+        "on-surface-variant": "#dbc1ba",
+        "surface-container": "#202020",
+        "surface-container-highest": "#353535",
+        "on-tertiary-container": "#402b00",
+        "tertiary-container": "#b3915a",
+        "surface-dim": "#131313",
+        "primary-fixed-dim": "#ffb4a1",
+        "on-primary-container": "#5b1604",
+        "on-surface": "#e5e2e1",
+        "on-tertiary": "#422c00",
+        "tertiary-fixed-dim": "#e6c185",
+        "surface-container-high": "#2a2a2a",
+        "primary": "#ffb4a1",
+        "on-primary": "#5d1805",
+      },
+      fontFamily: {
+        headline: ["Newsreader", "serif"],
+        body: ["Inter", "sans-serif"],
+        label: ["Inter", "sans-serif"],
+      },
+    },
+  },
+};

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="Raunak Raj is a Data Scientist and AI researcher focused on machine learning, deep learning, and generative AI projects."/>
+<meta name="keywords" content="Data Scientist, Machine Learning, Deep Learning, Generative AI, NLP, Computer Vision"/>
+<meta property="og:title" content="Raunak Raj — Data Scientist & AI Researcher"/>
+<meta property="og:description" content="Portfolio of Raunak Raj featuring machine learning, deep learning, and generative AI projects."/>
+<meta property="og:type" content="website"/>
+<meta property="twitter:card" content="summary_large_image"/>
+<meta property="twitter:title" content="Raunak Raj — Data Scientist & AI Researcher"/>
+<meta property="twitter:description" content="Portfolio featuring data science, deep learning, and generative AI work."/>
+<title>Raunak Raj — Data Scientist & AI Researcher</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<script src="tailwind-config.js"></script>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Raunak Raj",
+  "jobTitle": "Data Science Student",
+  "description": "Data scientist and AI researcher focused on machine learning, deep learning, and generative AI.",
+  "email": "mailto:rounakraj783@gmail.com",
+  "sameAs": [
+    "https://github.com/raunakraj",
+    "https://www.linkedin.com/in/raunakraj"
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="Main navigation" class="bg-[#131313]/95 backdrop-blur-md sticky top-0 z-50 border-b border-[#55423e]/12">
+  <div class="flex justify-between items-center px-6 md:px-12 py-5 w-full max-w-screen-2xl mx-auto">
+    <a href="#home" class="font-['Newsreader'] text-2xl italic font-medium text-[#e07a5f]">Raunak Raj</a>
+    <div class="hidden md:flex gap-10">
+      <a class="nav-link" href="#home" data-section="home">Home</a>
+      <a class="nav-link" href="#projects" data-section="projects">Projects</a>
+      <a class="nav-link" href="#about" data-section="about">About</a>
+      <a class="nav-link" href="#contact" data-section="contact">Contact</a>
+    </div>
+    <button type="button" aria-label="Toggle mobile menu" aria-controls="mobile-menu" aria-expanded="false" onclick="toggleMenu(this)" class="text-[#ffb4a1] md:hidden">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+  </div>
+  <div id="mobile-menu" class="flex-col gap-5 px-6 pb-6 md:hidden bg-[#131313]" aria-hidden="true">
+    <a class="nav-link block" href="#home" onclick="toggleMenu(document.querySelector('[aria-controls=\'mobile-menu\']'))">Home</a>
+    <a class="nav-link block" href="#projects" onclick="toggleMenu(document.querySelector('[aria-controls=\'mobile-menu\']'))">Projects</a>
+    <a class="nav-link block" href="#about" onclick="toggleMenu(document.querySelector('[aria-controls=\'mobile-menu\']'))">About</a>
+    <a class="nav-link block" href="#contact" onclick="toggleMenu(document.querySelector('[aria-controls=\'mobile-menu\']'))">Contact</a>
+  </div>
+</nav>
+
+<main role="main" class="max-w-screen-2xl mx-auto px-6 md:px-12">
+
+<!-- ══════════════ HOME ══════════════ -->
+<section id="home" class="pt-20 pb-32">
+
+  <!-- Hero -->
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center mb-32">
+    <div class="md:col-span-7">
+      <p class="reveal font-label text-xs uppercase tracking-[0.2em] text-[#9fd1b8] mb-4">Data Science · Machine Learning · Generative AI</p>
+      <h1 class="reveal rd1 font-headline text-6xl md:text-8xl italic leading-tight mb-8">
+        Building Minds<br/><span class="text-[#ffb4a1]">From Data.</span>
+      </h1>
+      <div class="reveal rd2 bg-[#1b1b1c] p-8 md:p-10 border-l-4 border-[#ffb4a1] mb-8">
+        <p class="font-headline text-xl italic leading-relaxed text-[#dbc1ba] max-w-2xl">
+          "Data is the language of the modern world. I've chosen to become fluent — not just to read it, but to teach machines to speak it back."
+        </p>
+      </div>
+      <div class="reveal rd3 flex gap-4 flex-wrap">
+        <a href="#projects" class="bg-[#ffb4a1] text-[#5d1805] px-8 py-3 rounded font-label text-xs uppercase tracking-widest hover:opacity-90 transition-all active:scale-95">View Projects</a>
+        <a href="#contact" class="border border-[#55423e] px-8 py-3 rounded font-label text-xs uppercase tracking-widest text-[#dbc1ba] hover:border-[#ffb4a1] hover:text-[#ffb4a1] transition-all">Get In Touch</a>
+        <a href="resume.pdf" download class="border border-[#9fd1b8] px-8 py-3 rounded font-label text-xs uppercase tracking-widest text-[#9fd1b8] hover:bg-[#9fd1b8] hover:text-[#023826] transition-all">Download Resume</a>
+      </div>
+    </div>
+
+    <!-- Neural net visual -->
+    <div class="md:col-span-5 relative h-[380px] md:h-[540px]">
+      <div class="absolute inset-0 bg-[#353535] rounded-lg rotate-2 translate-x-4 opacity-30"></div>
+      <div class="absolute inset-0 bg-[#202020] rounded-lg -rotate-1 overflow-hidden flex items-center justify-center shadow-2xl">
+        <svg viewBox="0 0 400 400" class="w-full h-full p-8 opacity-90" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="nn-title nn-desc">
+          <title id="nn-title">Neural network architecture illustration</title>
+          <desc id="nn-desc">Diagram showing four input neurons, three hidden neurons, and two output neurons connected by weighted edges.</desc>
+          <defs>
+            <radialGradient id="g" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffb4a1" stop-opacity="0.2"/>
+              <stop offset="100%" stop-color="#131313" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="400" height="400" fill="url(#g)"/>
+          <g stroke="#55423e" stroke-width="0.8" opacity="0.5">
+            <line x1="80" y1="80" x2="200" y2="120"/><line x1="80" y1="160" x2="200" y2="120"/>
+            <line x1="80" y1="240" x2="200" y2="120"/><line x1="80" y1="320" x2="200" y2="120"/>
+            <line x1="80" y1="80" x2="200" y2="200"/><line x1="80" y1="160" x2="200" y2="200"/>
+            <line x1="80" y1="240" x2="200" y2="200"/><line x1="80" y1="320" x2="200" y2="200"/>
+            <line x1="80" y1="80" x2="200" y2="280"/><line x1="80" y1="160" x2="200" y2="280"/>
+            <line x1="80" y1="240" x2="200" y2="280"/><line x1="80" y1="320" x2="200" y2="280"/>
+            <line x1="200" y1="120" x2="320" y2="160"/><line x1="200" y1="200" x2="320" y2="160"/>
+            <line x1="200" y1="280" x2="320" y2="160"/><line x1="200" y1="120" x2="320" y2="240"/>
+            <line x1="200" y1="200" x2="320" y2="240"/><line x1="200" y1="280" x2="320" y2="240"/>
+          </g>
+          <g fill="#1b1b1c" stroke="#e07a5f" stroke-width="1.5">
+            <circle cx="80" cy="80" r="14"/><circle cx="80" cy="160" r="14"/>
+            <circle cx="80" cy="240" r="14"/><circle cx="80" cy="320" r="14"/>
+          </g>
+          <g fill="#1b1b1c" stroke="#ffb4a1" stroke-width="2">
+            <circle cx="200" cy="120" r="16"/><circle cx="200" cy="200" r="16"/><circle cx="200" cy="280" r="16"/>
+          </g>
+          <g fill="#1b1b1c" stroke="#e6c185" stroke-width="1.5">
+            <circle cx="320" cy="160" r="14"/><circle cx="320" cy="240" r="14"/>
+          </g>
+          <g fill="#dbc1ba" font-family="Inter,sans-serif" font-size="9" text-anchor="middle" dominant-baseline="middle">
+            <text x="80" y="80">x₁</text><text x="80" y="160">x₂</text>
+            <text x="80" y="240">x₃</text><text x="80" y="320">x₄</text>
+            <text x="200" y="120">h₁</text><text x="200" y="200">h₂</text><text x="200" y="280">h₃</text>
+            <text x="320" y="160">ŷ₁</text><text x="320" y="240">ŷ₂</text>
+          </g>
+          <circle cx="200" cy="200" r="16" fill="none" stroke="#ffb4a1" stroke-width="1" opacity="0">
+            <animate attributeName="r" values="16;34;16" dur="2.8s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0.55;0;0.55" dur="2.8s" repeatCount="indefinite"/>
+          </circle>
+        </svg>
+      </div>
+      <div class="absolute -bottom-4 -left-4 bg-[#2a2a2a] border border-[#55423e]/30 px-4 py-2 rounded text-xs font-label uppercase tracking-widest text-[#9fd1b8]">Deep Learning</div>
+      <div class="absolute top-6 -right-4 bg-[#2a2a2a] border border-[#55423e]/30 px-4 py-2 rounded text-xs font-label uppercase tracking-widest text-[#e6c185]">GenAI</div>
+    </div>
+  </div>
+
+  <!-- Tagline -->
+  <div class="reveal max-w-4xl mx-auto text-center space-y-5 mb-32">
+    <span class="material-symbols-outlined text-[#e6c185] text-5xl">auto_awesome</span>
+    <h2 class="font-headline text-4xl italic text-[#e5e2e1]">Where mathematics meets meaning.</h2>
+    <p class="font-body text-lg text-[#dbc1ba] leading-relaxed px-4">
+      I'm a data science student passionate about building intelligent systems that learn, reason, and generate. From architecting neural networks to fine-tuning large language models, I approach every problem with both mathematical rigour and creative intuition.
+    </p>
+  </div>
+
+  <!-- Core Disciplines -->
+  <div class="flex items-baseline gap-4 mb-12">
+    <h3 class="font-headline text-3xl italic">Core Disciplines</h3>
+    <div class="h-px flex-grow bg-[#55423e] opacity-25"></div>
+    <p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">What I Do</p>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+    <div class="reveal bg-[#1b1b1c] p-8 rounded-lg hover:bg-[#202020] transition-all duration-500 group">
+      <span class="material-symbols-outlined text-[#ffb4a1] text-4xl mb-6 block group-hover:scale-110 transition-transform">psychology</span>
+      <h4 class="font-headline text-2xl italic mb-3">Deep Learning</h4>
+      <p class="font-body text-sm text-[#dbc1ba] leading-relaxed">Designing CNNs, LSTMs, GRUs and Transformers for vision, sequence, and language tasks.</p>
+    </div>
+    <div class="reveal rd1 bg-[#1b1b1c] p-8 rounded-lg hover:bg-[#202020] transition-all duration-500 group">
+      <span class="material-symbols-outlined text-[#9fd1b8] text-4xl mb-6 block group-hover:scale-110 transition-transform">spark</span>
+      <h4 class="font-headline text-2xl italic mb-3">Generative AI</h4>
+      <p class="font-body text-sm text-[#dbc1ba] leading-relaxed">Exploring LLMs, diffusion models, and prompt engineering to build next-gen AI applications.</p>
+    </div>
+    <div class="reveal rd2 bg-[#1b1b1c] p-8 rounded-lg hover:bg-[#202020] transition-all duration-500 group">
+      <span class="material-symbols-outlined text-[#e6c185] text-4xl mb-6 block group-hover:scale-110 transition-transform">insights</span>
+      <h4 class="font-headline text-2xl italic mb-3">Data Analysis</h4>
+      <p class="font-body text-sm text-[#dbc1ba] leading-relaxed">Transforming raw datasets into actionable insight through statistical analysis and rich visualization.</p>
+    </div>
+    <div class="reveal rd3 bg-[#1b1b1c] p-8 rounded-lg hover:bg-[#202020] transition-all duration-500 group">
+      <span class="material-symbols-outlined text-[#8ec0a7] text-4xl mb-6 block group-hover:scale-110 transition-transform">model_training</span>
+      <h4 class="font-headline text-2xl italic mb-3">ML Engineering</h4>
+      <p class="font-body text-sm text-[#dbc1ba] leading-relaxed">Building end-to-end pipelines from data preprocessing to model deployment and evaluation.</p>
+    </div>
+  </div>
+</section>
+
+<div class="h-px bg-[#55423e] opacity-15"></div>
+
+<!-- ══════════════ PROJECTS & TECH STACK ══════════════ -->
+<section id="projects" class="pt-24 pb-32">
+
+  <div class="reveal mb-16">
+    <p class="font-label text-xs uppercase tracking-[0.2em] text-[#9fd1b8] mb-4">The Workshop</p>
+    <div class="flex items-end justify-between flex-wrap gap-6">
+      <h2 class="font-headline text-5xl md:text-7xl italic leading-tight">Projects &<br/><span class="text-[#ffb4a1]">Tech Stack.</span></h2>
+      <p class="font-body text-[#dbc1ba] max-w-md leading-relaxed">Six experiments at the intersection of data, intelligence, and curiosity. Each project is a chapter in an ongoing story of learning.</p>
+    </div>
+  </div>
+
+  <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-32"></div>
+
+  <!-- Tech Stack Marquee -->
+  <div class="reveal flex items-baseline gap-4 mb-10">
+    <h3 class="font-headline text-3xl italic">Tech Stack</h3>
+    <div class="h-px flex-grow bg-[#55423e] opacity-25"></div>
+    <p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">The Toolkit</p>
+  </div>
+
+  <div id="ticker-rows" class="mb-16 -mx-6 md:-mx-12"></div>
+
+
+</section>
+
+<div class="h-px bg-[#55423e] opacity-15"></div>
+
+<!-- ══════════════ ABOUT ══════════════ -->
+<section id="about" class="pt-24 pb-32">
+
+  <div class="reveal mb-16">
+    <p class="font-label text-xs uppercase tracking-[0.2em] text-[#9fd1b8] mb-4">The Person</p>
+    <h2 class="font-headline text-5xl md:text-7xl italic leading-tight">About<br/><span class="text-[#ffb4a1]">Raunak Raj.</span></h2>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-16 mb-24">
+    <div class="md:col-span-7 space-y-6">
+      <div class="reveal bg-[#1b1b1c] p-8 border-l-4 border-[#ffb4a1]">
+        <p class="font-headline text-xl italic leading-relaxed text-[#dbc1ba]">
+          "I'm not just studying data science — I'm learning to see the world through the lens of patterns, probabilities, and possibilities. The more I learn, the more I realize how much of human experience can be understood through the right model."
+        </p>
+      </div>
+      <p class="reveal font-body text-[#dbc1ba] leading-relaxed">
+        I'm Raunak Raj, a data science student with a deep passion for machine learning, deep learning, and the rapidly evolving landscape of Generative AI. I thrive at the intersection of mathematical theory and practical engineering — where an equation becomes an algorithm, and an algorithm becomes something that actually learns.
+      </p>
+      <p class="reveal font-body text-[#dbc1ba] leading-relaxed">
+        My academic journey has taken me through the full spectrum of modern AI: from classical ML pipelines to convolutional networks, from recurrent sequence models to the attention mechanisms powering today's large language models. Every concept is a new lens through which to interpret the world's data.
+      </p>
+    </div>
+    <div class="md:col-span-5 space-y-4">
+      <div class="reveal flex items-center gap-4 bg-[#1b1b1c] p-5 rounded-lg">
+        <span class="material-symbols-outlined text-[#ffb4a1]">school</span>
+        <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Currently</p><p class="font-body text-sm text-[#e5e2e1] mt-0.5">Data Science Student</p></div>
+      </div>
+      <div class="reveal rd1 flex items-center gap-4 bg-[#1b1b1c] p-5 rounded-lg">
+        <span class="material-symbols-outlined text-[#9fd1b8]">location_on</span>
+        <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Based In</p><p class="font-body text-sm text-[#e5e2e1] mt-0.5">India</p></div>
+      </div>
+      <div class="reveal rd2 flex items-center gap-4 bg-[#1b1b1c] p-5 rounded-lg">
+        <span class="material-symbols-outlined text-[#e6c185]">interests</span>
+        <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Focus Areas</p><p class="font-body text-sm text-[#e5e2e1] mt-0.5">ML · DL · GenAI · Computer Vision · NLP</p></div>
+      </div>
+      <div class="reveal rd3 flex items-center gap-4 bg-[#1b1b1c] p-5 rounded-lg">
+        <span class="material-symbols-outlined text-[#8ec0a7]">open_in_new</span>
+        <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Open To</p><p class="font-body text-sm text-[#e5e2e1] mt-0.5">Research Collabs · Internships · Projects</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Timeline -->
+  <div class="flex items-baseline gap-4 mb-12">
+    <h3 class="font-headline text-3xl italic">The Journey</h3>
+    <div class="h-px flex-grow bg-[#55423e] opacity-25"></div>
+    <p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Milestones</p>
+  </div>
+  <div id="timeline-list" class="max-w-3xl mb-24"></div>
+
+  <!-- Philosophy -->
+  <div class="reveal bg-[#b3915a] text-[#402b00] p-12 rounded-lg relative overflow-hidden">
+    <div class="relative z-10 max-w-2xl">
+      <span class="material-symbols-outlined text-4xl mb-4 block">lightbulb</span>
+      <h5 class="font-headline text-2xl italic mb-4">My Philosophy</h5>
+      <p class="font-body italic leading-relaxed text-lg">"The best data scientists aren't those who know the most algorithms — they're the ones who ask the best questions. I measure my growth not in models built, but in curiosity sustained."</p>
+    </div>
+    <span class="material-symbols-outlined absolute -bottom-10 -right-10 text-[200px] opacity-10 rotate-12">neurology</span>
+  </div>
+</section>
+
+<div class="h-px bg-[#55423e] opacity-15"></div>
+
+<!-- ══════════════ CONTACT ══════════════ -->
+<section id="contact" class="pt-24 pb-32">
+
+  <div class="reveal mb-16">
+    <p class="font-label text-xs uppercase tracking-[0.2em] text-[#9fd1b8] mb-4">Let's Connect</p>
+    <h2 class="font-headline text-5xl md:text-7xl italic leading-tight mb-5">Get In<br/><span class="text-[#ffb4a1]">Touch.</span></h2>
+    <p class="font-body text-[#dbc1ba] max-w-xl leading-relaxed">Whether it's a collaboration, a question about my work, or just a conversation about AI — I'm always open to hearing from curious minds.</p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-16">
+    <!-- Form -->
+    <div class="md:col-span-7 reveal">
+      <form id="contact-form" class="space-y-6" novalidate>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div><label for="contact-name" class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] block mb-2">Your Name</label><input id="contact-name" name="name" class="c-input" placeholder="John Doe" type="text" required/></div>
+          <div><label for="contact-email" class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] block mb-2">Your Email</label><input id="contact-email" name="email" class="c-input" placeholder="john@example.com" type="email" required/></div>
+        </div>
+        <div><label for="contact-subject" class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] block mb-2">Subject</label><input id="contact-subject" name="subject" class="c-input" placeholder="Collaboration · Research · Just Saying Hi" type="text" required/></div>
+        <div><label for="contact-message" class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] block mb-2">Message</label><textarea id="contact-message" name="message" class="c-input" placeholder="Tell me what's on your mind..." rows="6" style="resize:vertical;" required></textarea></div>
+        <input type="text" name="company" autocomplete="off" tabindex="-1" class="hidden" aria-hidden="true"/>
+        <button id="contact-submit" type="submit" class="bg-[#ffb4a1] text-[#5d1805] px-10 py-4 rounded font-label text-xs uppercase tracking-widest hover:opacity-90 transition-all active:scale-95" aria-busy="false" aria-disabled="false">Send Message →</button>
+        <p id="form-status" class="hidden font-body text-sm mt-2" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <!-- Info -->
+    <div class="md:col-span-5 space-y-5">
+      <div class="reveal bg-[#1b1b1c] p-8 rounded-lg">
+        <h4 class="font-headline text-xl italic mb-6">Direct Lines</h4>
+        <div class="space-y-6">
+          <a href="mailto:rounakraj783@gmail.com" class="flex items-center gap-4 group">
+            <div class="w-12 h-12 bg-[#353535] rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-[#ffb4a1]/15 transition-colors"><span class="material-symbols-outlined text-[#ffb4a1]" style="font-size:20px;">mail</span></div>
+            <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60 mb-1">Email</p><p class="font-body text-sm text-[#e5e2e1] group-hover:text-[#ffb4a1] transition-colors break-all">rounakraj783@gmail.com</p></div>
+          </a>
+          <a href="https://github.com/RAUNAK-RAJ19" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 group">
+            <div class="w-12 h-12 bg-[#353535] rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-[#9fd1b8]/15 transition-colors"><span class="material-symbols-outlined text-[#9fd1b8]" style="font-size:20px;">code</span></div>
+            <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60 mb-1">GitHub</p><p class="font-body text-sm text-[#e5e2e1] group-hover:text-[#9fd1b8] transition-colors">github.com/RAUNAK-RAJ19</p></div>
+          </a>
+          <a href="https://linkedin.com/in/raunak-raj-9a556328b" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 group">
+            <div class="w-12 h-12 bg-[#353535] rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-[#e6c185]/15 transition-colors"><span class="material-symbols-outlined text-[#e6c185]" style="font-size:20px;">work</span></div>
+            <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60 mb-1">LinkedIn</p><p class="font-body text-sm text-[#e5e2e1] group-hover:text-[#e6c185] transition-colors">linkedin.com/in/raunak-raj-9a556328b</p></div>
+          </a>
+        </div>
+      </div>
+      <div class="reveal rd1 bg-[#1b1b1c] p-8 rounded-lg">
+        <h4 class="font-headline text-xl italic mb-3">Response Time</h4>
+        <p class="font-body text-sm text-[#dbc1ba] leading-relaxed">I typically respond within <span class="text-[#ffb4a1]">24–48 hours</span>. For urgent collaborations or research inquiries, email is the fastest route.</p>
+      </div>
+      <div class="reveal rd2 bg-[#b3915a] text-[#402b00] p-8 rounded-lg relative overflow-hidden">
+        <p class="font-headline text-lg italic leading-relaxed relative z-10">"Open to research collaborations, internship opportunities, and conversations about the future of AI."</p>
+        <span class="material-symbols-outlined absolute -bottom-6 -right-6 text-[100px] opacity-10">forum</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer role="contentinfo" class="bg-[#0e0e0e] pb-10 pt-14 border-t border-[#55423e]/12" style="position:relative;z-index:1;">
+  <div class="flex flex-col md:flex-row justify-between items-center px-6 md:px-12 w-full max-w-screen-2xl mx-auto gap-8">
+    <div>
+      <span class="font-['Newsreader'] italic text-2xl text-[#e07a5f]">Raunak Raj</span>
+      <p class="font-['Inter'] text-xs uppercase tracking-[0.05em] text-[#e5e2e1] opacity-35 mt-1">© 2024 Raunak Raj — Data Scientist & AI Student</p>
+    </div>
+    <div class="flex gap-8">
+      <a class="font-['Inter'] text-xs uppercase tracking-[0.05em] text-[#e5e2e1] opacity-40 hover:text-[#ffb4a1] hover:opacity-100 transition-all" href="#home">Home</a>
+      <a class="font-['Inter'] text-xs uppercase tracking-[0.05em] text-[#e5e2e1] opacity-40 hover:text-[#ffb4a1] hover:opacity-100 transition-all" href="#projects">Projects</a>
+      <a class="font-['Inter'] text-xs uppercase tracking-[0.05em] text-[#e5e2e1] opacity-40 hover:text-[#ffb4a1] hover:opacity-100 transition-all" href="#about">About</a>
+      <a class="font-['Inter'] text-xs uppercase tracking-[0.05em] text-[#e5e2e1] opacity-40 hover:text-[#ffb4a1] hover:opacity-100 transition-all" href="#contact">Contact</a>
+    </div>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rounakraj783%40gmail.com" target="_blank" rel="noopener noreferrer" class="bg-[#353535] px-8 py-3 rounded font-label text-xs uppercase tracking-widest text-[#ffb4a1] hover:bg-[#ffb4a1] hover:text-[#5d1805] transition-all">Email Me</a>
+  </div>
+</footer>
+
+<script src="data.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
