@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffb4a1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#131313" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#171415"/>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <g stroke="#55423e" stroke-opacity="0.35" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M160 0V500M320 0V500M480 0V500M640 0V500"/>
+  </g>
+  <g stroke="#ffb4a1" stroke-opacity="0.5" stroke-width="2">
+    <path d="M150 250C240 250 260 150 350 150"/>
+    <path d="M150 250C240 250 260 350 350 350"/>
+    <path d="M450 150C540 150 560 250 650 250"/>
+    <path d="M450 350C540 350 560 250 650 250"/>
+  </g>
+  <rect x="90" y="215" width="120" height="70" rx="12" fill="#202020" stroke="#ffb4a1" stroke-opacity="0.7"/>
+  <rect x="340" y="115" width="120" height="70" rx="12" fill="#202020" stroke="#9fd1b8" stroke-opacity="0.7"/>
+  <rect x="340" y="315" width="120" height="70" rx="12" fill="#202020" stroke="#e6c185" stroke-opacity="0.7"/>
+  <rect x="590" y="215" width="120" height="70" rx="12" fill="#202020" stroke="#ffb4a1" stroke-opacity="0.7"/>
+  <circle cx="150" cy="250" r="8" fill="#ffb4a1"/>
+  <circle cx="400" cy="150" r="8" fill="#9fd1b8"/>
+  <circle cx="400" cy="350" r="8" fill="#e6c185"/>
+  <circle cx="650" cy="250" r="8" fill="#ffb4a1"/>
+</svg>

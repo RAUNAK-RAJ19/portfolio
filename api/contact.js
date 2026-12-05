@@ -5,7 +5,15 @@ export default async function handler(req, res) {
   }
 
   try {
-    const { name, email, subject, message, company } = req.body || {};
+    let parsedBody = req.body;
+    if (typeof parsedBody === "string") {
+      try {
+        parsedBody = JSON.parse(parsedBody);
+      } catch (_parseError) {
+        return res.status(400).json({ error: "Invalid JSON request body." });
+      }
+    }
+    const { name, email, subject, message, company } = parsedBody || {};
 
     // Honeypot field: bots often fill hidden inputs.
     if (company) {

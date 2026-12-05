@@ -16,6 +16,7 @@ function renderProjects(projects) {
       const revealDelay = index % 3 === 1 ? 'rd1' : index % 3 === 2 ? 'rd2' : '';
       const hasRepo = typeof project.repoUrl === 'string' && project.repoUrl.trim().length > 0;
       const repoHref = hasRepo ? escapeHtml(project.repoUrl) : '#';
+      const repoLabel = escapeHtml(project.repoLabel || 'View Repository');
       const badges = (project.badges || [])
         .map(
           (badge) =>
@@ -27,7 +28,7 @@ function renderProjects(projects) {
         : '';
 
       return `
-        <article class="reveal ${revealDelay} proj-card group bg-[#1b1b1c] rounded-lg overflow-hidden hover:bg-[#202020] transition-all duration-500 cursor-pointer">
+        <article class="reveal ${revealDelay} proj-card group bg-[#1b1b1c] rounded-lg overflow-hidden hover:bg-[#202020] transition-all duration-500">
           <div class="aspect-[16/10] overflow-hidden relative">
             <div class="proj-img w-full h-full flex items-center justify-center relative" style="background: linear-gradient(135deg, ${escapeHtml(project.gradientFrom)}, ${escapeHtml(project.gradientTo)});">
               ${thumbMarkup}
@@ -45,7 +46,7 @@ function renderProjects(projects) {
               <span class="text-[#dbc1ba] text-xs font-label uppercase tracking-widest opacity-60">${escapeHtml(project.category)}</span>
             </div>
             <a href="${repoHref}" ${hasRepo ? 'target="_blank" rel="noopener noreferrer"' : ''} class="mt-4 inline-flex items-center text-xs font-label uppercase tracking-widest text-[#9fd1b8] hover:text-[#ffb4a1] transition-colors">
-              View Repository
+              ${repoLabel}
               <span class="material-symbols-outlined ml-1" style="font-size:14px;">open_in_new</span>
             </a>
           </div>
@@ -167,10 +168,24 @@ function initNav() {
         cur = id;
       }
     });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+      cur = 'contact';
+    }
     navLinks.forEach((l) => l.classList.toggle('active', l.dataset.section === cur));
   }
 
   window.addEventListener('scroll', updateNav, { passive: true });
+  window.addEventListener('resize', () => {
+    if (window.innerWidth >= 768) {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.querySelector('[aria-controls="mobile-menu"]');
+      if (menu && menu.classList.contains('open')) {
+        menu.classList.remove('open');
+        menu.setAttribute('aria-hidden', 'true');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
+      }
+    }
+  });
   updateNav();
 }
 
@@ -187,7 +202,7 @@ function initRevealAnimations() {
           }
         });
       },
-      { threshold: 0.15 }
+      { threshold: 0.08 }
     );
     revEls.forEach((el) => ro.observe(el));
   } else {
@@ -227,6 +242,12 @@ function initContactForm() {
       company: String(formData.get('company') || '').trim(),
     };
 
+    if (payload.company) {
+      setFormStatus('Message received. I will get back to you within 24-48 hours.', 'success');
+      contactForm.reset();
+      return;
+    }
+
     if (!payload.name || !payload.email || !payload.subject || !payload.message) {
       setFormStatus('Please fill in all fields before sending.', 'error');
       return;
@@ -234,6 +255,11 @@ function initContactForm() {
 
     if (!/^\S+@\S+\.\S+$/.test(payload.email)) {
       setFormStatus('Please enter a valid email address.', 'error');
+      return;
+    }
+
+    if (payload.message.length < 10 || payload.message.length > 2000) {
+      setFormStatus('Message must be between 10 and 2000 characters.', 'error');
       return;
     }
 
@@ -251,6 +277,10 @@ function initContactForm() {
       });
 
       const data = await response.json().catch(() => ({}));
+      if (response.status === 400) {
+        setFormStatus(data.error || 'Please check your message details and try again.', 'error');
+        return;
+      }
       if (!response.ok) {
         throw new Error(data.error || 'Unable to send message right now.');
       }
@@ -280,7 +310,93 @@ function initContactForm() {
   contactForm.addEventListener('submit', handleSubmit);
 }
 
+function initPreloader() {
+  const preloader = document.getElementById('preloader');
+  const percentEl = document.getElementById('preloader-percent');
+  const hudLines = preloader ? [...preloader.querySelectorAll('.hud-line')] : [];
+
+  if (!preloader || !percentEl) {
+    document.body.classList.remove('is-loading');
+    return;
+  }
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const updateHudLines = (pct) => {
+    hudLines.forEach((line) => {
+      const threshold = Number(line.dataset.threshold || 0);
+      if (pct >= threshold) {
+        line.classList.add('is-visible');
+      }
+    });
+  };
+
+  const finishLoading = () => {
+    percentEl.textContent = '100';
+    updateHudLines(100);
+    preloader.classList.add('is-done');
+    preloader.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('is-loading');
+
+    window.setTimeout(() => {
+      preloader.style.display = 'none';
+    }, 720);
+  };
+
+  if (prefersReducedMotion) {
+    finishLoading();
+    return;
+  }
+
+  const durationMs = 3400;
+  let startTime = null;
+  let pageReady = document.readyState === 'complete';
+
+  window.addEventListener(
+    'load',
+    () => {
+      pageReady = true;
+    },
+    { once: true }
+  );
+
+  // Safety cap in case an external resource is slow
+  window.setTimeout(() => {
+    pageReady = true;
+  }, 4600);
+
+  function easeInOutCubic(t) {
+    return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  }
+
+  function step(timestamp) {
+    if (startTime === null) startTime = timestamp;
+    const elapsed = timestamp - startTime;
+    const rawProgress = Math.min(elapsed / durationMs, 1);
+    const maxAllowed = pageReady ? 1 : 0.92;
+    const effective = Math.min(easeInOutCubic(rawProgress), maxAllowed);
+    const pct = Math.round(effective * 100);
+
+    percentEl.textContent = String(pct);
+    updateHudLines(pct);
+
+    if (effective < 1 || !pageReady) {
+      window.requestAnimationFrame(step);
+      return;
+    }
+
+    window.setTimeout(finishLoading, 340);
+  }
+
+  window.requestAnimationFrame(step);
+}
+
 function initializePortfolio() {
+  initPreloader();
+  const yearEl = document.getElementById('copyright-year');
+  if (yearEl) {
+    yearEl.textContent = String(new Date().getFullYear());
+  }
   initializeDataDrivenSections();
   initNav();
   initRevealAnimations();

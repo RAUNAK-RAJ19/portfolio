@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#e6c185" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#131313" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#181613"/>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <g stroke="#55423e" stroke-opacity="0.35">
+    <line x1="110" y1="390" x2="690" y2="390"/>
+    <line x1="110" y1="310" x2="690" y2="310" stroke-dasharray="5 5"/>
+    <line x1="110" y1="230" x2="690" y2="230" stroke-dasharray="5 5"/>
+    <line x1="110" y1="150" x2="690" y2="150" stroke-dasharray="5 5"/>
+  </g>
+  <path d="M130 370C230 365 290 315 390 240C470 180 560 130 670 115" stroke="#e6c185" stroke-width="4" stroke-linecap="round"/>
+  <path d="M130 370C230 365 290 315 390 240C470 180 560 130 670 115V390H130Z" fill="#e6c185" fill-opacity="0.1"/>
+  <circle cx="245" cy="336" r="6" fill="#ffb4a1"/>
+  <circle cx="390" cy="240" r="7" fill="#e6c185"/>
+  <circle cx="535" cy="150" r="6" fill="#9fd1b8"/>
+  <circle cx="670" cy="115" r="7" fill="#e6c185"/>
+  <rect x="130" y="95" width="190" height="64" rx="10" fill="#1b1b1c" stroke="#e6c185" stroke-opacity="0.45"/>
+  <rect x="150" y="114" width="90" height="8" rx="4" fill="#dbc1ba" fill-opacity="0.4"/>
+  <rect x="150" y="132" width="140" height="10" rx="5" fill="#e6c185" fill-opacity="0.7"/>
+</svg>
