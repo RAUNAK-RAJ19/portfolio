@@ -3,41 +3,74 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta name="description" content="Raunak Raj is a Data Scientist and AI researcher focused on machine learning, deep learning, and generative AI projects."/>
-<meta name="keywords" content="Data Scientist, Machine Learning, Deep Learning, Generative AI, NLP, Computer Vision"/>
-<meta property="og:title" content="Raunak Raj — Data Scientist & AI Researcher"/>
-<meta property="og:description" content="Portfolio of Raunak Raj featuring machine learning, deep learning, and generative AI projects."/>
+<meta name="description" content="Raunak Raj is a Data Scientist and AI/ML Engineer focused on machine learning, deep learning, RAG, and generative AI systems."/>
+<meta name="keywords" content="Data Scientist, AI/ML Engineer, Machine Learning, Deep Learning, Generative AI, RAG, LangChain, NLP, Computer Vision"/>
+<meta property="og:title" content="Raunak Raj — Data Scientist & AI/ML Engineer"/>
+<meta property="og:description" content="Portfolio of Raunak Raj featuring machine learning, deep learning, RAG, and generative AI projects."/>
 <meta property="og:type" content="website"/>
 <meta property="twitter:card" content="summary_large_image"/>
-<meta property="twitter:title" content="Raunak Raj — Data Scientist & AI Researcher"/>
-<meta property="twitter:description" content="Portfolio featuring data science, deep learning, and generative AI work."/>
-<title>Raunak Raj — Data Scientist & AI Researcher</title>
+<meta property="twitter:title" content="Raunak Raj — Data Scientist & AI/ML Engineer"/>
+<meta property="twitter:description" content="Portfolio featuring data science, deep learning, RAG, and generative AI work."/>
+<title>Raunak Raj — Data Scientist & AI/ML Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Inter:wght@100..900&family=Barlow+Condensed:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-<link href="styles.css" rel="stylesheet"/>
-<script src="tailwind-config.js"></script>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="tailwind-config.js"></script>
+<link href="styles.css" rel="stylesheet"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Raunak Raj",
-  "jobTitle": "Data Science Student",
-  "description": "Data scientist and AI researcher focused on machine learning, deep learning, and generative AI.",
+  "jobTitle": "Data Scientist & AI/ML Engineer",
+  "description": "Data science student and AI/ML engineer focused on machine learning, deep learning, RAG, and generative AI.",
   "email": "mailto:rounakraj783@gmail.com",
   "sameAs": [
-    "https://github.com/raunakraj",
-    "https://www.linkedin.com/in/raunakraj"
+    "https://github.com/RAUNAK-RAJ19",
+    "https://www.linkedin.com/in/raunak-raj-9a556328b"
   ]
 }
 </script>
 </head>
-<body>
+<body class="is-loading">
+
+<!-- PRELOADER -->
+<div id="preloader" role="status" aria-live="polite" aria-label="Loading portfolio">
+  <div class="preloader-stars" aria-hidden="true"></div>
+
+  <!-- Curved eclipse horizon -->
+  <div class="preloader-orbit" aria-hidden="true">
+    <div class="preloader-sphere"></div>
+  </div>
+
+  <div class="preloader-stage">
+    <!-- Left HUD terminal box -->
+    <div class="preloader-hud">
+      <svg class="preloader-hud-frame" viewBox="0 0 360 156" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points="14,1 359,1 359,142 346,155 1,155 1,14" fill="rgba(19, 19, 19, 0.65)" stroke="rgba(219, 193, 186, 0.28)" stroke-width="1"/>
+      </svg>
+      <div class="preloader-hud-dots" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="preloader-hud-lines">
+        <p class="hud-line is-visible" data-threshold="0">/ Loading...</p>
+        <p class="hud-line" data-threshold="20">/ mission:.........initialized.</p>
+        <p class="hud-line" data-threshold="52">/ system check:.....completed.</p>
+        <p class="hud-line hud-accent" data-threshold="76">/ status: &gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt; portfolio<br/>ready — launching experience</p>
+      </div>
+    </div>
+
+    <!-- Right condensed percentage -->
+    <div class="preloader-counter">
+      <span id="preloader-percent" class="preloader-num">0</span><span class="preloader-pct">%</span>
+    </div>
+  </div>
+</div>
 
 <!-- NAV -->
-<nav role="navigation" aria-label="Main navigation" class="bg-[#131313]/95 backdrop-blur-md sticky top-0 z-50 border-b border-[#55423e]/12">
+<nav role="navigation" aria-label="Main navigation" class="bg-[#131313]/95 backdrop-blur-md sticky top-0 z-50 border-b border-[#55423e]/[0.12]">
   <div class="flex justify-between items-center px-6 md:px-12 py-5 w-full max-w-screen-2xl mx-auto">
     <a href="#home" class="font-['Newsreader'] text-2xl italic font-medium text-[#e07a5f]">Raunak Raj</a>
     <div class="hidden md:flex gap-10">
@@ -78,7 +111,7 @@
       <div class="reveal rd3 flex gap-4 flex-wrap">
         <a href="#projects" class="bg-[#ffb4a1] text-[#5d1805] px-8 py-3 rounded font-label text-xs uppercase tracking-widest hover:opacity-90 transition-all active:scale-95">View Projects</a>
         <a href="#contact" class="border border-[#55423e] px-8 py-3 rounded font-label text-xs uppercase tracking-widest text-[#dbc1ba] hover:border-[#ffb4a1] hover:text-[#ffb4a1] transition-all">Get In Touch</a>
-        <a href="resume.pdf" download class="border border-[#9fd1b8] px-8 py-3 rounded font-label text-xs uppercase tracking-widest text-[#9fd1b8] hover:bg-[#9fd1b8] hover:text-[#023826] transition-all">Download Resume</a>
+        <a href="resume.pdf" download="Raunak_Raj_Resume.pdf" class="border border-[#9fd1b8] px-8 py-3 rounded font-label text-xs uppercase tracking-widest text-[#9fd1b8] hover:bg-[#9fd1b8] hover:text-[#023826] transition-all">Download Resume</a>
       </div>
     </div>
 
@@ -182,7 +215,7 @@
     <p class="font-label text-xs uppercase tracking-[0.2em] text-[#9fd1b8] mb-4">The Workshop</p>
     <div class="flex items-end justify-between flex-wrap gap-6">
       <h2 class="font-headline text-5xl md:text-7xl italic leading-tight">Projects &<br/><span class="text-[#ffb4a1]">Tech Stack.</span></h2>
-      <p class="font-body text-[#dbc1ba] max-w-md leading-relaxed">Six experiments at the intersection of data, intelligence, and curiosity. Each project is a chapter in an ongoing story of learning.</p>
+      <p class="font-body text-[#dbc1ba] max-w-md leading-relaxed">Nine projects spanning RAG systems, full-stack AI applications, machine learning pipelines, and data visualization.</p>
     </div>
   </div>
 
@@ -218,28 +251,32 @@
         </p>
       </div>
       <p class="reveal font-body text-[#dbc1ba] leading-relaxed">
-        I'm Raunak Raj, a data science student with a deep passion for machine learning, deep learning, and the rapidly evolving landscape of Generative AI. I thrive at the intersection of mathematical theory and practical engineering — where an equation becomes an algorithm, and an algorithm becomes something that actually learns.
+        I'm Raunak Raj, a Computer Science Engineering (Data Science) student at SRM Institute of Science and Technology (2024–2028) and former Data Science Intern at Codveda Company. I design, build, and deploy machine learning and Generative AI systems — from data cleaning and model evaluation to QLoRA/LoRA fine-tuning, retrieval-augmented generation (RAG), and FastAPI services.
       </p>
       <p class="reveal font-body text-[#dbc1ba] leading-relaxed">
-        My academic journey has taken me through the full spectrum of modern AI: from classical ML pipelines to convolutional networks, from recurrent sequence models to the attention mechanisms powering today's large language models. Every concept is a new lens through which to interpret the world's data.
+        With hands-on experience across PyTorch, Scikit-learn, LangChain, LangGraph, embeddings, vector databases, Power BI, and cloud platforms (AWS &amp; Google Cloud), I thrive where mathematical theory meets practical engineering. Certified in SQL (HackerRank), Google AI Essentials, Google Cloud Big Data &amp; Analytics, and Forage simulations with J.P. Morgan Chase &amp; Co. and Deloitte.
       </p>
     </div>
     <div class="md:col-span-5 space-y-4">
       <div class="reveal flex items-center gap-4 bg-[#1b1b1c] p-5 rounded-lg">
         <span class="material-symbols-outlined text-[#ffb4a1]">school</span>
-        <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Currently</p><p class="font-body text-sm text-[#e5e2e1] mt-0.5">Data Science Student</p></div>
+        <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Education</p><p class="font-body text-sm text-[#e5e2e1] mt-0.5">B.Tech CSE (Data Science) · SRM IST (2024–2028)</p></div>
       </div>
       <div class="reveal rd1 flex items-center gap-4 bg-[#1b1b1c] p-5 rounded-lg">
-        <span class="material-symbols-outlined text-[#9fd1b8]">location_on</span>
-        <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Based In</p><p class="font-body text-sm text-[#e5e2e1] mt-0.5">India</p></div>
+        <span class="material-symbols-outlined text-[#9fd1b8]">work_history</span>
+        <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Experience</p><p class="font-body text-sm text-[#e5e2e1] mt-0.5">Data Science Intern · Codveda Company (Dec 2025)</p></div>
       </div>
       <div class="reveal rd2 flex items-center gap-4 bg-[#1b1b1c] p-5 rounded-lg">
-        <span class="material-symbols-outlined text-[#e6c185]">interests</span>
-        <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Focus Areas</p><p class="font-body text-sm text-[#e5e2e1] mt-0.5">ML · DL · GenAI · Computer Vision · NLP</p></div>
+        <span class="material-symbols-outlined text-[#9fd1b8]">location_on</span>
+        <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Based In</p><p class="font-body text-sm text-[#e5e2e1] mt-0.5">Ghaziabad, UP, India</p></div>
       </div>
       <div class="reveal rd3 flex items-center gap-4 bg-[#1b1b1c] p-5 rounded-lg">
+        <span class="material-symbols-outlined text-[#e6c185]">interests</span>
+        <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Focus Areas</p><p class="font-body text-sm text-[#e5e2e1] mt-0.5">ML · DL · GenAI · RAG · NLP · Computer Vision</p></div>
+      </div>
+      <div class="reveal rd4 flex items-center gap-4 bg-[#1b1b1c] p-5 rounded-lg">
         <span class="material-symbols-outlined text-[#8ec0a7]">open_in_new</span>
-        <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Open To</p><p class="font-body text-sm text-[#e5e2e1] mt-0.5">Research Collabs · Internships · Projects</p></div>
+        <div><p class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] opacity-60">Open To</p><p class="font-body text-sm text-[#e5e2e1] mt-0.5">AI/ML Internships · Research Collabs · Projects</p></div>
       </div>
     </div>
   </div>
@@ -279,11 +316,11 @@
     <div class="md:col-span-7 reveal">
       <form id="contact-form" class="space-y-6" novalidate>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div><label for="contact-name" class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] block mb-2">Your Name</label><input id="contact-name" name="name" class="c-input" placeholder="John Doe" type="text" required/></div>
-          <div><label for="contact-email" class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] block mb-2">Your Email</label><input id="contact-email" name="email" class="c-input" placeholder="john@example.com" type="email" required/></div>
+          <div><label for="contact-name" class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] block mb-2">Your Name</label><input id="contact-name" name="name" autocomplete="name" class="c-input" placeholder="John Doe" type="text" required/></div>
+          <div><label for="contact-email" class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] block mb-2">Your Email</label><input id="contact-email" name="email" autocomplete="email" class="c-input" placeholder="john@example.com" type="email" required/></div>
         </div>
         <div><label for="contact-subject" class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] block mb-2">Subject</label><input id="contact-subject" name="subject" class="c-input" placeholder="Collaboration · Research · Just Saying Hi" type="text" required/></div>
-        <div><label for="contact-message" class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] block mb-2">Message</label><textarea id="contact-message" name="message" class="c-input" placeholder="Tell me what's on your mind..." rows="6" style="resize:vertical;" required></textarea></div>
+        <div><label for="contact-message" class="font-label text-xs uppercase tracking-widest text-[#dbc1ba] block mb-2">Message</label><textarea id="contact-message" name="message" class="c-input" placeholder="Tell me what's on your mind..." rows="6" minlength="10" maxlength="2000" style="resize:vertical;" required></textarea></div>
         <input type="text" name="company" autocomplete="off" tabindex="-1" class="hidden" aria-hidden="true"/>
         <button id="contact-submit" type="submit" class="bg-[#ffb4a1] text-[#5d1805] px-10 py-4 rounded font-label text-xs uppercase tracking-widest hover:opacity-90 transition-all active:scale-95" aria-busy="false" aria-disabled="false">Send Message →</button>
         <p id="form-status" class="hidden font-body text-sm mt-2" role="status" aria-live="polite"></p>
@@ -324,11 +361,11 @@
 </main>
 
 <!-- FOOTER -->
-<footer role="contentinfo" class="bg-[#0e0e0e] pb-10 pt-14 border-t border-[#55423e]/12" style="position:relative;z-index:1;">
+<footer role="contentinfo" class="bg-[#0e0e0e] pb-10 pt-14 border-t border-[#55423e]/[0.12]" style="position:relative;z-index:1;">
   <div class="flex flex-col md:flex-row justify-between items-center px-6 md:px-12 w-full max-w-screen-2xl mx-auto gap-8">
     <div>
       <span class="font-['Newsreader'] italic text-2xl text-[#e07a5f]">Raunak Raj</span>
-      <p class="font-['Inter'] text-xs uppercase tracking-[0.05em] text-[#e5e2e1] opacity-35 mt-1">© 2024 Raunak Raj — Data Scientist & AI Student</p>
+      <p class="font-['Inter'] text-xs uppercase tracking-[0.05em] text-[#e5e2e1] opacity-35 mt-1">© <span id="copyright-year">2026</span> Raunak Raj — Data Scientist &amp; AI/ML Engineer</p>
     </div>
     <div class="flex gap-8">
       <a class="font-['Inter'] text-xs uppercase tracking-[0.05em] text-[#e5e2e1] opacity-40 hover:text-[#ffb4a1] hover:opacity-100 transition-all" href="#home">Home</a>
